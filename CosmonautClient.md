@@ -1,4 +1,5 @@
 The CosmonautClient is the main wrapper around the DocumentClient that the SDK exposes.
+Ideally you want your CosmonautClient to be a singleton.
 
 It adds several features on top the DocumentClient such as:
 
